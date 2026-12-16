@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pdf-bookmark-cli"
+version = "0.1.0"
+description = "Headless PDF bookmark editing with lossless titles and structured output"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+dependencies = ["PyMuPDF>=1.24"]
+
+[project.scripts]
+pdf-bookmark = "pdf_bookmark_cli:main"
+
+[project.urls]
+Repository = "https://github.com/vhuuyt/pdf-bookmark-cli"
+
+[tool.setuptools]
+py-modules = ["pdf_bookmark_cli"]
+
+[tool.pdf-bookmark-cli]
+check = "python -m unittest discover -s tests -v"
